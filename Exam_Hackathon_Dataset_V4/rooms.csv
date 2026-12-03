@@ -1,0 +1,8 @@
+room_id,building,floor,exam_capacity,rows,columns,accessible,room_type,required_tas
+R101,Academic A,0,24,4,6,1,regular,2
+R102,Academic A,0,36,6,6,1,regular,2
+R103,Academic A,0,60,6,10,1,regular,3
+R201,Academic A,1,30,5,6,0,regular,2
+R202,Academic A,1,40,5,8,0,regular,2
+R301,Academic A,2,48,6,8,0,regular,3
+SICK,Academic A,0,12,3,4,1,sick,0

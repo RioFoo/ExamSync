@@ -1,0 +1,17 @@
+parameter,value
+exam_start_date,2027-01-11
+exam_calendar_days,14
+allowed_weekdays,Monday-Friday
+slots_per_day,2
+faculty_per_regular_room,1
+ta_students_per_assistant,20
+min_departments_per_regular_room,2
+adjacency,horizontal_and_vertical
+ta_max_workload_difference,1
+min_reserve_faculty_per_active_slot,1
+max_reserve_faculty_per_active_slot,3
+faculty_per_sick_room,1
+ta_per_sick_room,0
+sick_room_duty_counts_as_regular,1
+reserve_base,SICK
+ground_floor_number,0

@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.streamlit/
+.venv/
+venv/
+*.xlsx
+*.zip
+.DS_Store
+Thumbs.db
